@@ -1,66 +1,116 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CAPITALFORGE | FTMO Trader Secrets & Insider Rules</title>
+    <title>CAPITALFORGE | Road to $100k FTMO Funded Account</title>
     <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
         body {
             background-color: #13171d;
             color: #f3f4f6;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.55;
+            line-height: 1.5;
             min-height: 100vh;
             padding: 24px 16px;
         }
-        .wrapper { max-width: 540px; margin: 0 auto; }
-        .header { text-align: center; margin-bottom: 24px; }
-        .tag {
+        .wrapper {
+            max-width: 520px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        .logo-wrap {
+            position: relative;
             display: inline-block;
-            background-color: rgba(212, 175, 55, 0.14);
-            color: #f3d066;
-            border: 1px solid rgba(212, 175, 55, 0.35);
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            padding: 4px 12px;
-            border-radius: 999px;
-            margin-bottom: 10px;
-        }
-        h1 { font-size: 26px; font-weight: 900; letter-spacing: 0.8px; margin-bottom: 6px; }
-        .text-white { color: #ffffff; }
-        .text-gold { color: #d4af37; }
-        .subtitle { font-size: 14px; color: #9ca3af; max-width: 440px; margin: 0 auto; }
-
-        .secret-card {
-            background-color: #1a2029;
-            border: 1px solid rgba(212, 175, 55, 0.25);
-            border-radius: 16px;
-            padding: 18px 20px;
             margin-bottom: 16px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
         }
-        .secret-num {
-            font-size: 11px;
-            font-weight: 800;
-            color: #d4af37;
+        .logo-circle {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid #d4af37;
+            background-color: #181d24;
+            overflow: hidden;
+            margin: 0 auto;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+        }
+        .status-dot {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            width: 18px;
+            height: 18px;
+            background-color: #10b981;
+            border: 3px solid #13171d;
+            border-radius: 50%;
+        }
+        h1 {
+            font-size: 30px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
-            letter-spacing: 1px;
             margin-bottom: 4px;
         }
-        .secret-title { font-size: 17px; font-weight: 800; color: #ffffff; margin-bottom: 8px; }
-        .secret-body { font-size: 14px; color: #d1d5db; }
-        .highlight { color: #f3d066; font-weight: 600; }
+        .text-white { color: #ffffff; }
+        .text-gold { color: #d4af37; }
+        .text-light-gold { color: #f3d066; }
+        .text-muted { color: #9ca3af; }
+        .text-emerald { color: #34d399; }
+        .text-red { color: #f87171; }
 
-        .cta-box {
-            background: linear-gradient(145deg, #1f2631 0%, #161b22 100%);
-            border: 1px solid rgba(212, 175, 55, 0.45);
+        .handle {
+            font-size: 14px;
+            font-weight: 600;
+            color: #f3d066;
+            margin-bottom: 12px;
+        }
+        .bio {
+            font-size: 14px;
+            color: #d1d5db;
+            max-width: 420px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #1a2029;
+            border: 1px solid rgba(212, 175, 55, 0.3);
             border-radius: 16px;
             padding: 20px;
-            margin-top: 22px;
-            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        }
+        .badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: rgba(16, 185, 129, 0.2);
+            color: #6ee7b7;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-bottom-left-radius: 12px;
+            border-left: 1px solid rgba(16, 185, 129, 0.3);
+            border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+            margin-top: 6px;
+        }
+        .card-desc {
+            font-size: 14px;
+            color: #d1d5db;
+            margin-bottom: 18px;
         }
         .btn-gold {
             display: block;
@@ -68,81 +118,400 @@
             background: linear-gradient(90deg, #aa8520 0%, #d4af37 50%, #f3d066 100%);
             color: #13171d;
             font-weight: 800;
-            font-size: 15px;
+            font-size: 16px;
+            text-align: center;
             text-decoration: none;
-            padding: 14px 18px;
+            padding: 14px 20px;
             border-radius: 12px;
-            margin-top: 14px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35);
         }
-        .nav-back {
+        .sub-checks {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 12px;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+        .banner-section {
+            margin-bottom: 20px;
+        }
+        .banner-label {
             display: block;
             text-align: center;
-            margin-top: 16px;
-            color: #9ca3af;
-            font-size: 13px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #6b7280;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .banner-box {
+            display: block;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #2a323f;
             text-decoration: none;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+        }
+        .ftmo-official-banner {
+            background: radial-gradient(circle at 20% 50%, #0a3871 0%, #051326 60%, #020813 100%);
+            padding: 22px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .ftmo-logo-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .ftmo-title {
+            font-size: 22px;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+        .ftmo-sub {
+            font-size: 13px;
+            color: #e5e7eb;
+            margin-bottom: 14px;
+            max-width: 290px;
+            line-height: 1.4;
+        }
+        .ftmo-btn {
+            display: inline-block;
+            background-color: #0084ff;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 13px;
+            padding: 9px 18px;
+            border-radius: 8px;
+            letter-spacing: 0.5px;
+        }
+        .secondary-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-decoration: none;
+            color: #ffffff;
+        }
+        .icon-box {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background-color: rgba(212, 175, 55, 0.12);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        .calc-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        label {
+            display: block;
+            font-size: 12px;
+            color: #d1d5db;
+            margin-bottom: 6px;
+        }
+        select {
+            width: 100%;
+            background-color: #13171d;
+            border: 1px solid #2a323f;
+            border-radius: 8px;
+            padding: 10px;
+            color: #ffffff;
+            font-size: 14px;
+        }
+        .results-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+            background-color: #13171d;
+            border: 1px solid #2a323f;
+            border-radius: 12px;
+            padding: 12px 8px;
+            text-align: center;
+        }
+        .res-label {
+            display: block;
+            font-size: 11px;
+            color: #9ca3af;
+            margin-bottom: 4px;
+        }
+        .res-val {
+            font-size: 15px;
+            font-weight: 800;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .feature-item {
+            background-color: #1a2029;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 12px;
+            padding: 12px 8px;
+            text-align: center;
+        }
+        .feature-item h4 {
+            font-size: 12px;
+            color: #ffffff;
+            margin: 6px 0 4px;
+        }
+        .feature-item p {
+            font-size: 11px;
+            color: #9ca3af;
         }
         footer {
-            margin-top: 24px;
             text-align: center;
             font-size: 11px;
             color: #6b7280;
-            padding-bottom: 16px;
+            padding-bottom: 20px;
+        }
+        footer p {
+            margin-bottom: 8px;
         }
     </style>
 </head>
 <body>
+
+    <script>
+        // =====================================================================
+        // KÖZPONTI BEÁLLÍTÁSOK - A TE SAJÁT LINKED ÉS BANNERED BEILLESZTVE!
+        // =====================================================================
+        const AFFILIATE_CONFIG = {
+            affiliateLink: "https://join.ftmo.com/LnhPXZzhFFZzioslwjIP",
+            bannerImageUrl: "1797160017269.png",
+            traderHandle: "@capitalforge",
+            bioText: "Forging trading discipline daily. Documenting my demo journey under strict FTMO rules before scaling to a $100,000 Funded Account."
+        };
+    </script>
+
     <div class="wrapper">
+        
+        <!-- 1. FEJLÉC ÉS AZ ÚJ CAPITALFORGE LOGÓ -->
         <header class="header">
-            <span class="tag">Vault • Insider Playbook</span>
-            <h1><span class="text-white">CAPITAL</span><span class="text-gold">FORGE SECRETS</span></h1>
-            <p class="subtitle">The unspoken rules, drawdown traps, and execution habits that separate funded traders from daily resets.</p>
+            <div class="logo-wrap">
+                <div class="logo-circle">
+                    <svg viewBox="0 0 320 320" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="320" height="320" fill="#181d24"/>
+                        <g stroke="#ffffff" stroke-opacity="0.07" stroke-width="1">
+                            <line x1="60" y1="80" x2="260" y2="80"/>
+                            <line x1="60" y1="110" x2="260" y2="110"/>
+                            <line x1="60" y1="140" x2="260" y2="140"/>
+                            <line x1="60" y1="170" x2="260" y2="170"/>
+                            <line x1="80" y1="60" x2="80" y2="190"/>
+                            <line x1="120" y1="60" x2="120" y2="190"/>
+                            <line x1="160" y1="60" x2="160" y2="190"/>
+                            <line x1="200" y1="60" x2="200" y2="190"/>
+                            <line x1="240" y1="60" x2="240" y2="190"/>
+                        </g>
+                        <!-- Japán gyertyák -->
+                        <line x1="95" y1="122" x2="95" y2="155" stroke="#22c55e" stroke-width="2.5"/>
+                        <rect x="89" y="132" width="12" height="18" rx="1.5" fill="#22c55e"/>
+                        <line x1="120" y1="108" x2="120" y2="142" stroke="#22c55e" stroke-width="2.5"/>
+                        <rect x="114" y="124" width="12" height="10" rx="1.5" fill="#22c55e"/>
+                        <line x1="145" y1="98" x2="145" y2="148" stroke="#22c55e" stroke-width="2.5"/>
+                        <rect x="139" y="110" width="12" height="28" rx="1.5" fill="#22c55e"/>
+                        <line x1="170" y1="86" x2="170" y2="142" stroke="#ef4444" stroke-width="2.5"/>
+                        <rect x="164" y="96" width="12" height="34" rx="1.5" fill="#ef4444"/>
+                        <!-- Arany Bika -->
+                        <path d="M 55 152 Q 62 125 82 122 C 95 92 145 72 182 88" fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M 66 156 Q 74 132 88 128" fill="none" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 208 86 C 222 72 242 66 254 62 C 246 74 236 82 225 88" fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M 218 92 C 234 86 248 84 260 82 C 250 92 238 96 226 98" fill="none" stroke="#d4af37" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M 226 98 L 244 126 L 236 144 L 214 148 L 204 166" fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <polygon points="222,108 231,112 224,116" fill="#d4af37"/>
+                        <path d="M 156 154 Q 168 164 176 174" fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M 184 152 L 188 172" fill="none" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Felfelé törő arany nyíl -->
+                        <polyline points="68,178 106,144 134,158 228,74" fill="none" stroke="#f3d066" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <polygon points="242,61 214,67 234,89" fill="#f3d066"/>
+                        <!-- CAPITALFORGE felirat -->
+                        <text x="160" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="25" letter-spacing="1">
+                            <tspan fill="#ffffff">CAPITAL</tspan><tspan fill="#d4af37">FORGE</tspan>
+                        </text>
+                    </svg>
+                </div>
+                <span class="status-dot"></span>
+            </div>
+
+            <h1><span class="text-white">CAPITAL</span><span class="text-gold">FORGE</span></h1>
+            <p id="display-handle" class="handle">@capitalforge • Prop Firm Journey</p>
+            <p id="display-bio" class="bio">
+                Forging trading discipline daily. Documenting my demo journey under strict FTMO rules before scaling to a $100,000 Funded Account.
+            </p>
         </header>
 
-        <div class="secret-card">
-            <div class="secret-num">Secret #01 • Drawdown Math</div>
-            <div class="secret-title">Floating Drawdown Counts Against You</div>
-            <p class="secret-body">
-                Traders often blow accounts because they look at closed trades instead of <span class="highlight">equity</span>. An open trade dipping past your daily limit can trigger a breach even if price later reverses. Always size for worst-case intra-trade heat.
+        <!-- 2. ELSŐDLEGES CTA: FTMO FREE TRIAL -->
+        <section class="card">
+            <div class="badge">100% RISK-FREE START</div>
+            <h2 class="card-title">🛡️ Don't Buy a Challenge Yet!</h2>
+            <p class="card-desc">
+                Forge your edge in real market conditions first. Take the official <strong class="text-white">14-Day FTMO Free Trial</strong>—the exact same environment I use to practice before risking capital.
             </p>
-        </div>
-
-        <div class="secret-card">
-            <div class="secret-num">Secret #02 • Free Trial Edge</div>
-            <div class="secret-title">Treat the 14-Day Free Trial Like Real Money</div>
-            <p class="secret-body">
-                Most people treat free trials like a casino. Use the <span class="highlight">FTMO Free Trial</span> to test your exact risk-per-trade, session limits, and emotional triggers before spending a cent on an evaluation.
-            </p>
-        </div>
-
-        <div class="secret-card">
-            <div class="secret-num">Secret #03 • Session Discipline</div>
-            <div class="secret-title">Stop Trading After Two Red Trades</div>
-            <p class="secret-body">
-                Revenge trading is the #1 killer of prop accounts. Cap yourself at <span class="highlight">0.5%–1% risk per trade</span> and walk away for the day after two losses—protecting capital beats forcing a recovery.
-            </p>
-        </div>
-
-        <div class="secret-card">
-            <div class="secret-num">Secret #04 • Consistency Over Speed</div>
-            <div class="secret-title">You Don't Need Home Runs to Get Funded</div>
-            <p class="secret-body">
-                Passing is about steady execution without rule violations, not hitting a lucky 5% spike in one afternoon. Small, repeatable gains keep your buffer intact.
-            </p>
-        </div>
-
-        <div class="cta-box">
-            <div style="font-size: 17px; font-weight: 800; color: #ffffff;">Ready to Test These Rules in Practice?</div>
-            <p style="font-size: 13px; color: #d1d5db; margin-top: 6px;">Start with the official FTMO Free Trial or dive straight into an evaluation using my partner link.</p>
-            <a href="https://join.ftmo.com/LnhPXZzhFFZzioslwjIP" target="_blank" rel="noopener noreferrer" class="btn-gold">
-                Open Official FTMO Link →
+            <a href="https://join.ftmo.com/LnhPXZzhFFZzioslwjIP" target="_blank" rel="noopener noreferrer" class="affiliate-cta-link btn-gold">
+                Start Official FTMO Free Trial →
             </a>
-            <a href="index.html" class="nav-back">← Back to CAPITALFORGE Main Page</a>
-        </div>
+            <div class="sub-checks">
+                <span>✓ No credit card required</span>
+                <span>✓ Official FTMO metrics</span>
+            </div>
+        </section>
+
+        <!-- 3. HIVATALOS FTMO BANNER (A TE LINKEDDEL) -->
+        <section class="banner-section">
+            <span class="banner-label">Official Partner Program</span>
+            <a href="https://join.ftmo.com/LnhPXZzhFFZzioslwjIP" target="_blank" rel="noopener noreferrer" class="affiliate-cta-link banner-box" id="banner-container">
+                <img src="1797160017269.png" alt="FTMO Traders Wanted - Earn up to 90% of your simulated profits" style="width: 100%; height: auto; display: block;" onerror="this.style.display='none'; document.getElementById('fallback-banner').style.display='block';">
+                <div id="fallback-banner" class="ftmo-official-banner">
+                    <div class="ftmo-logo-row">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 12L12 22L22 12L12 2Z" stroke="#ffffff" stroke-width="2.5"/>
+                            <path d="M12 7L7 12L12 17" stroke="#0084ff" stroke-width="2.5"/>
+                        </svg>
+                        <span style="color: #ffffff; font-weight: 900; font-size: 20px; letter-spacing: 1px;">FTMO</span>
+                    </div>
+                    <div class="ftmo-title">TRADERS WANTED</div>
+                    <div class="ftmo-sub">GROW WITH US AND EARN UP TO 90% OF YOUR SIMULATED PROFITS.</div>
+                    <span class="ftmo-btn">START NOW</span>
+                </div>
+            </a>
+        </section>
+
+        <!-- 4. MÁSODLAGOS CTA: ÉLES KIHÍVÁS -->
+        <section class="card">
+            <a href="https://join.ftmo.com/LnhPXZzhFFZzioslwjIP" target="_blank" rel="noopener noreferrer" class="affiliate-cta-link secondary-link">
+                <div style="display: flex; align-items: center;">
+                    <div class="icon-box">🏆</div>
+                    <div>
+                        <div style="font-weight: 700; font-size: 15px;">Ready for the Real Challenge?</div>
+                        <div style="font-size: 12px; color: #9ca3af;">Get funded up to $200,000 • Up to 90% Profit Split</div>
+                    </div>
+                </div>
+                <span class="text-gold" style="font-weight: 900; font-size: 18px;">›</span>
+            </a>
+        </section>
+
+        <!-- 5. FTMO RISK & DRAWDOWN KALKULÁTOR -->
+        <section class="card">
+            <h3 style="font-size: 16px; font-weight: 700; color: #ffffff; margin-bottom: 4px;">📊 FTMO Risk & Drawdown Calculator</h3>
+            <p style="font-size: 12px; color: #9ca3af; margin-bottom: 14px;">Protect your capital. Never breach the daily loss limit.</p>
+
+            <div class="calc-grid">
+                <div>
+                    <label for="account-size">Account Size ($)</label>
+                    <select id="account-size">
+                        <option value="10000">$10,000 Account</option>
+                        <option value="25000">$25,000 Account</option>
+                        <option value="50000">$50,000 Account</option>
+                        <option value="100000" selected>$100,000 Account</option>
+                        <option value="200000">$200,000 Account</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="risk-percent">Risk Per Trade (%)</label>
+                    <select id="risk-percent">
+                        <option value="0.25">0.25% (Ultra Safe)</option>
+                        <option value="0.5" selected>0.50% (Recommended)</option>
+                        <option value="1.0">1.00% (Standard)</option>
+                        <option value="2.0">2.00% (Aggressive)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="results-grid">
+                <div>
+                    <span class="res-label">Risk / Trade</span>
+                    <span id="calc-risk-amount" class="res-val text-light-gold">$500</span>
+                </div>
+                <div style="border-left: 1px solid #2a323f; border-right: 1px solid #2a323f;">
+                    <span class="res-label">Max Daily Loss</span>
+                    <span id="calc-daily-loss" class="res-val text-red">$5,000</span>
+                </div>
+                <div>
+                    <span class="res-label">Losses to Fail</span>
+                    <span id="calc-trades-left" class="res-val text-emerald">10 trades</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MIÉRT AZ FTMO? -->
+        <section>
+            <h3 style="text-align: center; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #9ca3af; margin-bottom: 12px;">Why CAPITALFORGE Trusts FTMO</h3>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div style="font-size: 20px;">🏛️</div>
+                    <h4>Industry Leader</h4>
+                    <p>Operating since 2015 with proven track record.</p>
+                </div>
+                <div class="feature-item">
+                    <div style="font-size: 20px;">⚡</div>
+                    <h4>Fast Payouts</h4>
+                    <p>Bi-weekly payouts processed within 8 hours.</p>
+                </div>
+                <div class="feature-item">
+                    <div style="font-size: 20px;">🔄</div>
+                    <h4>Fee Refund</h4>
+                    <p>100% fee refunded with your first profit split.</p>
+                </div>
+            </div>
+        </section>
 
         <footer>
-            Affiliate link included. Trading involves substantial risk; past performance does not guarantee future results.
+            <p><strong>Affiliate Disclosure:</strong> Some links on this page are affiliate links. If you choose to purchase a challenge through them, CAPITALFORGE may earn a commission at no extra cost to you.</p>
+            <p><strong>Risk Warning:</strong> Trading involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results.</p>
         </footer>
+
     </div>
+
+    <script>
+        (function() {
+            const handleEl = document.getElementById('display-handle');
+            const bioEl = document.getElementById('display-bio');
+
+            if (handleEl) handleEl.textContent = AFFILIATE_CONFIG.traderHandle + " • Prop Firm Journey";
+            if (bioEl) bioEl.textContent = AFFILIATE_CONFIG.bioText;
+
+            const links = document.querySelectorAll('.affiliate-cta-link');
+            links.forEach(function(link) {
+                link.href = AFFILIATE_CONFIG.affiliateLink;
+            });
+
+            const accountSelect = document.getElementById('account-size');
+            const riskSelect = document.getElementById('risk-percent');
+            const riskAmountEl = document.getElementById('calc-risk-amount');
+            const dailyLossEl = document.getElementById('calc-daily-loss');
+            const tradesLeftEl = document.getElementById('calc-trades-left');
+
+            function updateCalculator() {
+                const accountSize = parseFloat(accountSelect.value) || 100000;
+                const riskPercent = parseFloat(riskSelect.value) || 0.5;
+                const riskPerTrade = accountSize * (riskPercent / 100);
+                const maxDailyLoss = accountSize * 0.05;
+                const tradesToFail = Math.floor(maxDailyLoss / riskPerTrade);
+
+                riskAmountEl.textContent = "$" + riskPerTrade.toLocaleString('en-US', { maximumFractionDigits: 0 });
+                dailyLossEl.textContent = "$" + maxDailyLoss.toLocaleString('en-US', { maximumFractionDigits: 0 });
+                tradesLeftEl.textContent = tradesToFail + " trades";
+            }
+
+            accountSelect.addEventListener('change', updateCalculator);
+            riskSelect.addEventListener('change', updateCalculator);
+            updateCalculator();
+        })();
+    </script>
 </body>
 </html>
+
+```
